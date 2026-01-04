@@ -1,0 +1,32 @@
+{
+  "originHash" : "435efdfbf3bbb726a10c4a602bf4e77e4f35d33ad6739b1bbde28b36333be170",
+  "pins" : [
+    {
+      "identity" : "papyrus",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/joshuawright11/papyrus",
+      "state" : {
+        "revision" : "25c64995aa32d181b3f1e74fe8a9dd6846548ed4"
+      }
+    },
+    {
+      "identity" : "swift-syntax",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-syntax",
+      "state" : {
+        "revision" : "0687f71944021d616d34d922343dcef086855920",
+        "version" : "600.0.1"
+      }
+    },
+    {
+      "identity" : "zen",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/dotaeva/zen",
+      "state" : {
+        "revision" : "1570bf86bd5aa0120f339e9c574f21a91a0b8d2f",
+        "version" : "1.1.0"
+      }
+    }
+  ],
+  "version" : 3
+}
