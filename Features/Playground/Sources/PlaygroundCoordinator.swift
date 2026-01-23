@@ -6,10 +6,10 @@
 //
 
 import SwiftUI
-import Zen
+import Scaffolding
 
-@Flow @Observable
-public final class PlaygroundCoordinator: FlowCoordinatable {
+@Scaffoldable @Observable
+public final class PlaygroundCoordinator: @MainActor FlowCoordinatable {
     public var stack: FlowStack<PlaygroundCoordinator> = .init(root: .playground(id: 0))
     
     func playground(id: Int) -> some View { makePlayground(id: id) }

@@ -8,17 +8,17 @@
 import FeatureLandmarks
 import FeaturePlayground
 import SwiftUI
-import Zen
+import Scaffolding
 
-@Flow
-final class AppCoordinator: TabCoordinatable {
+@Scaffoldable
+final class AppCoordinator: @MainActor TabCoordinatable {
     var tabItems: TabItems<AppCoordinator> = .init(tabs: [.landmarks, .search, .playground], visibility: .visible)
     
     func landmarks() -> (any Coordinatable, some View) { makeLandmarks() }
     func playground() -> (any Coordinatable, some View) { makePlayground() }
     func search() -> (any Coordinatable, some View, TabRole) { makeSearch() }
     
-    @FlowIgnored
+    @ScaffoldingIgnored
     func customize(_ view: AnyView) -> some View {
         if #available(iOS 26.0, *) {
             return view

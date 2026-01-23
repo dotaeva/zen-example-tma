@@ -1,5 +1,5 @@
 {
-  "originHash" : "435efdfbf3bbb726a10c4a602bf4e77e4f35d33ad6739b1bbde28b36333be170",
+  "originHash" : "1783481c978d443fd3723901f590c7c44a4a7114b974a7b482ed942066d5aac7",
   "pins" : [
     {
       "identity" : "papyrus",
@@ -10,21 +10,21 @@
       }
     },
     {
+      "identity" : "scaffolding",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/dotaeva/scaffolding",
+      "state" : {
+        "revision" : "72101941a437a44f17560e4a4d8cf1485c81db88",
+        "version" : "2.0.0"
+      }
+    },
+    {
       "identity" : "swift-syntax",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-syntax",
       "state" : {
         "revision" : "0687f71944021d616d34d922343dcef086855920",
         "version" : "600.0.1"
-      }
-    },
-    {
-      "identity" : "zen",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/dotaeva/zen",
-      "state" : {
-        "revision" : "1570bf86bd5aa0120f339e9c574f21a91a0b8d2f",
-        "version" : "1.1.0"
       }
     }
   ],

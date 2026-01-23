@@ -15,7 +15,7 @@ import PackageDescription
 let package = Package(
     name: "zen-example",
     dependencies: [
-        .package(url: "https://github.com/dotaeva/zen", exact: "1.1.0"),
+        .package(url: "https://github.com/dotaeva/scaffolding", exact: "2.0.0"),
         .package(url: "https://github.com/joshuawright11/papyrus", revision: "25c64995aa32d181b3f1e74fe8a9dd6846548ed4"),
     ]
 )

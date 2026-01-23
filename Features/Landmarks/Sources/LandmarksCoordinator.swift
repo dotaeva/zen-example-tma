@@ -7,10 +7,10 @@
 
 import Core
 import SwiftUI
-import Zen
+import Scaffolding
 
-@Flow @Observable
-public final class LandmarksCoordinator: FlowCoordinatable {
+@Scaffoldable @Observable
+public final class LandmarksCoordinator: @MainActor FlowCoordinatable {
     public var stack: FlowStack<LandmarksCoordinator> = .init(root: .landmarksList)
     private var landmarksApi: LandmarksAPI
     

@@ -79,7 +79,7 @@ let project = Project(
         makeModule(
             name: "Core",
             dependencies: [
-                .external(name: "Zen"),
+                .external(name: "Scaffolding"),
             ]
         ),
         
